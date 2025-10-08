@@ -1,0 +1,28 @@
+
+[
+  {
+    "id": 1,
+    "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "alt": "Slide 1"
+  },
+  {
+    "id": 2,
+    "videoUrl": "https://www.youtube.com/embed/9bZkp7q19f0",
+    "alt": "Slide 2"
+  },
+  {
+    "id": 3,
+    "videoUrl": "https://www.youtube.com/embed/3JZ_D3ELwOQ",
+    "alt": "Slide 3"
+  },
+  {
+    "id": 4,
+    "videoUrl": "https://www.youtube.com/embed/kJQP7kiw5Fk",
+    "alt": "Slide 4"
+  },
+  {
+    "id": 5,
+    "videoUrl": "https://www.youtube.com/embed/tgbNymZ7vqY",
+    "alt": "Slide 5"
+  }
+]

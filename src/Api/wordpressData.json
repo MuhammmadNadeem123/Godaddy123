@@ -1,0 +1,25 @@
+{
+  "wordpress": {
+    "services": [
+      {
+        "id": "hosting",
+        "title": "Hosting for WordPress",
+        "price": "Rs999/mo",
+        "description": "Let AI quickly build a fully-managed website that's always up to date, with no worries.",
+        "buttonText": "Explore Plans and Pricing",
+        "bgColor": "bg-teal-50",
+        "image": "wordpress"
+      },
+      {
+        "id": "ssl",
+        "title": "SSL Certificates",
+        "price": "Rs10,999/yr",
+        "description": "Help keep sensitive data secure on your site and boost search ranking with an SSL Certificate.",
+        "buttonText": "Secure Your Data",
+        "bgColor": "bg-blue-50",
+        "image": "ssl",
+        "recommended": true
+      }
+    ]
+  }
+}

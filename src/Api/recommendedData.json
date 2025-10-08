@@ -1,0 +1,33 @@
+{
+  "recommended": {
+    "services": [
+      {
+        "id": "email",
+        "title": "Professional Email",
+        "price": "Rs219 per user/mo",
+        "description": "Earn trust from your customers with an email address that matches your domain.",
+        "buttonText": "Get Started",
+        "bgColor": "bg-orange-50",
+        "image": "email"
+      },
+      {
+        "id": "websites",
+        "title": "Websites",
+        "price": "Rs1,099/mo",
+        "description": "Start for free and quickly design a beautiful, mobile-friendly site.",
+        "buttonText": "Create Your Site",
+        "bgColor": "bg-blue-50",
+        "image": "website"
+      },
+      {
+        "id": "hosting",
+        "title": "Web Hosting",
+        "price": "Rs999/mo",
+        "description": "Get fast load times and 99.9% uptime guaranteed.***",
+        "buttonText": "View Plans and Pricing",
+        "bgColor": "bg-green-50",
+        "image": "hosting"
+      }
+    ]
+  }
+}

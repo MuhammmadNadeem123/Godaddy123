@@ -1,0 +1,7 @@
+{
+  "tabs": [
+    { "id": "domains", "label": "Domains" },
+    { "id": "recommended", "label": "Recommended" },
+    { "id": "wordpress", "label": "WordPress and Security" }
+  ]
+}

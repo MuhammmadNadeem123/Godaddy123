@@ -1,0 +1,18 @@
+{
+  "domains": {
+    "title": "Domains",
+    "subtitle": "Get started with the perfect domain, which comes with free domain privacy protection forever.",
+    "buttonText": "Search Domains",
+    "searchPlaceholder": "happy-fox|",
+    "suggestions": [
+      { "name": "happy-fox.com", "available": true },
+      { "name": "happy-fox.shop", "available": false },
+      { "name": "happy-fox.store", "available": false }
+    ],
+    "promotion": {
+      "show": true,
+      "text": "Domain Secured",
+      "icon": "✓"
+    }
+  }
+}
